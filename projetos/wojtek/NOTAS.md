@@ -1,6 +1,13 @@
 # Wojtek, o urso que virou soldado
 
-Status: vídeo sem narração pronto em `videos/historia-real-wojtek.mp4`. Falta a narração em português do Brasil. Ainda não foi postado.
+Status: versão final em duas partes, `videos/wojtek-parte-1.mp4` e `videos/wojtek-parte-2.mp4`, aprovada em 27/12/2026. O vídeo sem narração e o roteiro abaixo são a primeira versão.
+
+## Versão em duas partes
+- Voz: Kokoro (kokoro-onnx, voz `pm_alex`, velocidade 1.06, `pt-br`). Modelo em github.com/thewh1teagle/kokoro-onnx, release `model-files-v1.0`.
+- `roteiro.json`: falas por cena. `voz.py` gera a voz e os tempos (`t.json`). `musica.py` usa a música de `build.py`. `mix.sh` junta voz e música.
+- `parte-1` e `parte-2`: cenas (`page.html`), `render.js` e áudio final.
+- Os scripts usam os caminhos da pasta de trabalho original e precisam de ajuste.
+- Histórias longas são divididas em parte 1 e parte 2.
 
 ## Montagem
 - `page.html`: cenas em canvas, 1080x1920. A duração de cada cena é o primeiro número de cada item de `S`.
