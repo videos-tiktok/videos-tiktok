@@ -1,0 +1,25 @@
+# Histórias reais no TikTok júpiter 35: guia de produção
+
+## Regras
+- História real, conferida em pelo menos duas fontes. O que for duvidoso é dito como duvidoso no vídeo ("segundo os soldados", "há quem duvide").
+- Desenho simples e original. Nada de personagens, logos ou músicas de outros. Nenhuma pessoa viva como tema. Sem sangue nem morte mostrada.
+- Narração sempre: Kokoro `pm_alex`, já configurada em `kit/voz.py`.
+- Cada vídeo tem de 60 a 75 segundos. História longa vira parte 1, 2 e, se precisar, 3 ou mais, com etiqueta na tela e "PARTE N |" no começo da legenda. Cada parte termina com gancho para a próxima.
+- **Só postar depois que o usuário assistir e der o ok, naquela conversa.** Postar com o selo de IA.
+
+## Passo a passo
+1. `bash kit/setup.sh` (baixa a voz do GitHub, uns 700 MB). Rodar os outros comandos na raiz do repositório.
+2. Criar `projetos/NOME/roteiro.json`: `{"1": [["frase 1","frase 2"], ...], "2": [...]}`. Cada item é uma cena com 1 a 3 frases curtas; 10 a 13 cenas por parte, uns 950 caracteres. Escrever nomes estrangeiros como se fala em português (Vóitek). A última cena de uma parte que continua diz "Continua na parte dois."
+3. `python3 kit/voz.py projetos/NOME` mostra a duração e o que o reconhecimento de fala entendeu. Se uma frase sair trocada, reescrever a frase, não insistir.
+4. Criar `projetos/NOME/cenas-1.js`, `cenas-2.js`...: uma lista `[(t,q)=>{...}, ...]`, uma função por cena. `t` é o tempo na cena e `q[i]` é quando a frase i começa. Modelo completo: `projetos/wojtek/cenas-1.js`. Desenhos novos (personagens, cenários) vão em `projetos/NOME/extra.js`.
+5. `python3 kit/monta.py projetos/NOME 1 TOTAL_DE_PARTES`
+6. `NODE_PATH=$(npm root -g) node kit/render.js projetos/NOME/parte-1 folha` e olhar `folha.jpg`: texto cortado, sobreposto ou desenho errado se corrige antes do vídeo.
+7. `python3 kit/musica.py projetos/NOME/parte-1` (opções: `--tom`, `--batida`, `--tensao INICIO FIM`)
+8. `bash kit/final.sh projetos/NOME 1 videos/NOME-parte-1.mp4`
+
+## Desenho
+- Tela 1080x1920. Chão perto de y=1500 a 1600, personagens com os pés ali. Texto no alto, até y=750. Nada importante abaixo de 1650 nem à direita de x=950 entre y=800 e 1500 (botões do TikTok).
+- `txt([[texto, tamanho, cor, tipo], ...], t - q[1] + .1, {y})`: linhas com até 860 px de largura (acima disso dá erro "largo"). Tipo `'b'` é etiqueta amarela, `'s'` é letra pequena.
+- `at(x,y,escala,()=>desenho,giro)`, `el` elipse, `rr` retângulo redondo, `poly`, `limb` braço ou traço, `sky`, `hill`, `raios`, `stars`, `noite`, `navio`, `montes`, `truck`, `fogueira`, `proibido`.
+- `bear(o,t)`, `man(o,t)` soldado, `pes({pants,shirt,hair,skirt,long},t)` pessoa comum. `SAD=1` no começo da cena deixa as pessoas sérias.
+- Cada história precisa de personagem próprio em `extra.js`, no mesmo estilo de formas simples. Não transformar o urso em outro bicho só trocando a cor.

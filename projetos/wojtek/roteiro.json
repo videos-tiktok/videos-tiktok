@@ -1,26 +1,105 @@
-{"p1":[
-["Este soldado era um urso.","E a história é real."],
-["Irã, 1942.","Soldados poloneses cruzam as montanhas do país."],
-["Na estrada, eles encontram um menino com um filhote de urso.","A mãe do ursinho tinha sido morta por caçadores."],
-["Irena, uma jovem refugiada, se encanta com o bichinho.","E convence um tenente a comprar o filhote."],
-["Ele era tão pequeno que tomava leite condensado na garrafa.","Irena cuidou dele por três meses."],
-["Depois, o urso foi morar com uma companhia do exército polonês.","E ganhou um nome: Vóitek."],
-["Ele cresceu imitando os soldados.","Marchava em pé, batia continência","e adorava uma luta de brincadeira."],
-["No frio, dormia ao lado dos amigos.","E a bebida preferida dele era cerveja.","Ele também fumava, e até comia cigarros."],
-["No calor, ele aprendeu a ligar o chuveiro sozinho.","E até ajudou a pegar um ladrão escondido no banho!"],
-["Com a tropa, passou por Iraque, Síria e Egito.","Até que veio a ordem: lutar na Itália."],
-["Só que havia um problema.","O navio era britânico, e animais não podiam embarcar."],
-["Será que deixaram o amigo para trás?","Continua na parte dois."]],
-"p2":[
-["Parte dois.","O urso que virou soldado de verdade."],
-["Os poloneses vão para a Itália.","Mas, no navio britânico, animais são proibidos."],
-["A solução?","Alistaram o urso!","Vóitek virou soldado raso, com número de serviço."],
-["Em 1944, a tropa chega a Monte Cassino, na Itália.","Uma das batalhas mais duras da guerra."],
-["Segundo os soldados, o urso viu os colegas carregando munição.","Então, ele quis ajudar.","Levava caixas de 45 quilos."],
-["Há quem duvide dessa parte.","Mas um soldado britânico disse ter visto a cena."],
-["Depois da vitória, ele foi promovido a cabo.","E o símbolo da companhia virou um urso com um projétil."],
-["Quando a guerra acabou, Vóitek foi com a tropa para a Escócia.","Lá, virou sócio honorário de uma associação de poloneses e escoceses."],
-["Em 1947, a companhia foi desfeita.","E ele foi morar no zoológico de Edimburgo."],
-["Os velhos amigos iam visitá-lo.","E ele ainda reagia ao ouvir polonês."],
-["Vóitek morreu em 1963, com 21 anos.","Hoje, tem estátuas na Polônia, na Escócia e na Itália."],
-["Você já conhecia essa história?"]]}
+{
+ "1": [
+  [
+   "Este soldado era um urso.",
+   "E a história é real."
+  ],
+  [
+   "Irã, 1942.",
+   "Soldados poloneses cruzam as montanhas do país."
+  ],
+  [
+   "Na estrada, eles encontram um menino com um filhote de urso.",
+   "A mãe do ursinho tinha sido morta por caçadores."
+  ],
+  [
+   "Irena, uma jovem refugiada, se encanta com o bichinho.",
+   "E convence um tenente a comprar o filhote."
+  ],
+  [
+   "Ele era tão pequeno que tomava leite condensado na garrafa.",
+   "Irena cuidou dele por três meses."
+  ],
+  [
+   "Depois, o urso foi morar com uma companhia do exército polonês.",
+   "E ganhou um nome: Vóitek."
+  ],
+  [
+   "Ele cresceu imitando os soldados.",
+   "Marchava em pé, batia continência",
+   "e adorava uma luta de brincadeira."
+  ],
+  [
+   "No frio, dormia ao lado dos amigos.",
+   "E a bebida preferida dele era cerveja.",
+   "Ele também fumava, e até comia cigarros."
+  ],
+  [
+   "No calor, ele aprendeu a ligar o chuveiro sozinho.",
+   "E até ajudou a pegar um ladrão escondido no banho!"
+  ],
+  [
+   "Com a tropa, passou por Iraque, Síria e Egito.",
+   "Até que veio a ordem: lutar na Itália."
+  ],
+  [
+   "Só que havia um problema.",
+   "O navio era britânico, e animais não podiam embarcar."
+  ],
+  [
+   "Será que deixaram o amigo para trás?",
+   "Continua na parte dois."
+  ]
+ ],
+ "2": [
+  [
+   "Parte dois.",
+   "O urso que virou soldado de verdade."
+  ],
+  [
+   "Os poloneses vão para a Itália.",
+   "Mas, no navio britânico, animais são proibidos."
+  ],
+  [
+   "A solução?",
+   "Alistaram o urso!",
+   "Vóitek virou soldado raso, com número de serviço."
+  ],
+  [
+   "Em 1944, a tropa chega a Monte Cassino, na Itália.",
+   "Uma das batalhas mais duras da guerra."
+  ],
+  [
+   "Segundo os soldados, o urso viu os colegas carregando munição.",
+   "Então, ele quis ajudar.",
+   "Levava caixas de 45 quilos."
+  ],
+  [
+   "Há quem duvide dessa parte.",
+   "Mas um soldado britânico disse ter visto a cena."
+  ],
+  [
+   "Depois da vitória, ele foi promovido a cabo.",
+   "E o símbolo da companhia virou um urso com um projétil."
+  ],
+  [
+   "Quando a guerra acabou, Vóitek foi com a tropa para a Escócia.",
+   "Lá, virou sócio honorário de uma associação de poloneses e escoceses."
+  ],
+  [
+   "Em 1947, a companhia foi desfeita.",
+   "E ele foi morar no zoológico de Edimburgo."
+  ],
+  [
+   "Os velhos amigos iam visitá-lo.",
+   "E ele ainda reagia ao ouvir polonês."
+  ],
+  [
+   "Vóitek morreu em 1963, com 21 anos.",
+   "Hoje, tem estátuas na Polônia, na Escócia e na Itália."
+  ],
+  [
+   "Você já conhecia essa história?"
+  ]
+ ]
+}

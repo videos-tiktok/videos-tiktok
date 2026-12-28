@@ -1,6 +1,8 @@
 <!doctype html><meta charset=utf-8><style>body{margin:0;font-family:Anton}i{font-family:"Fira Sans";font-weight:700}</style><canvas id=c width=1080 height=1920></canvas><span>x</span><i>x</i>
 <script>
-let SAD=0;const x=c.getContext('2d',{willReadFrequently:true}),W=1080,H=1920,T=Math.PI*2;
+// Funções de desenho (canvas 1080x1920). Ver GUIA.md
+
+let SAD=0;const x=document.getElementById('c').getContext('2d',{willReadFrequently:true}),W=1080,H=1920,T=Math.PI*2;
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ez=v=>1-Math.pow(1-cl(v),3),back=v=>{v=cl(v);return 1+2.2*Math.pow(v-1,3)+1.2*Math.pow(v-1,2)};
 const rnd=i=>{let s=Math.sin(i*127.1+3.7)*43758.5453;return s-Math.floor(s)};
 const INK='#1d1a2b',FUR='#7a4526',FURD='#5b301b',MUZ='#d9a066',AMB='#f6b13d',PAPER='#fff3dc',OLV='#66703f',OLVD='#4a5230',SKIN='#e0a47c';
@@ -92,7 +94,9 @@ function castelo(){poly([[620,1240],[640,1110],[700,1100],[705,1060],[760,1060],
 function caixa(){rr(-90,-300,180,120,8,'#b98645');for(let i=0;i<3;i++){x.fillStyle='#8f6230';x.fillRect(-90,-302+i*42,180,6)}}
 function fogueira(t){x.save();limb([-90,0,0,-10,90,16],30,'#6b3f22');limb([-90,16,0,-6,90,0],30,'#54301a');for(let i=0;i<3;i++){let h=[90,130,100][i]*(1+.18*Math.sin(t*13+i*2)),a=(i-1)*42;x.beginPath();x.moveTo(a-34,0);x.quadraticCurveTo(a-30,-h*.6,a+Math.sin(t*9+i)*12,-h);x.quadraticCurveTo(a+34,-h*.5,a+34,0);x.fillStyle=['#f0782a','#ffb53c','#f0782a'][i];x.fill()}x.restore()}
 function noite(t){sky('#141a3a','#3c3a6b');stars(t);el(850,860,70,70,'#ffeec2');hill(1330,30,.005,'#262447',2);poly([[40,1420],[200,1130],[360,1420]],'#59603c');poly([[170,1420],[200,1130],[235,1420]],INK);hill(1420,14,.006,'#1b1932');let f=1+.06*Math.sin(t*17),g=x.createRadialGradient(540,1540,30,540,1540,620*f);g.addColorStop(0,'rgba(255,165,60,.6)');g.addColorStop(1,'rgba(255,165,60,0)');x.fillStyle=g;x.fillRect(0,800,W,1120)}
-const TD=[4.033333333333333, 5.366666666666666, 6.066666666666666, 7.266666666666667, 8.333333333333334, 5.3, 6.433333333333334, 7.933333333333334, 6.8, 5.133333333333334, 7.266666666666667, 4.233333333333333],TQ=[[0.2, 1.306], [0.2, 2.22], [0.2, 1.23, 2.729], [0.2, 4.597], [0.2, 3.672, 5.435], [0.2, 2.233], [0.2, 2.908], [0.2, 3.509], [0.2, 3.744], [0.2, 2.473], [0.2, 3.927], [0.2]];const S=[
+
+
+const ROTULO="PARTE 2 DE 2",TD=[4.033333333333333, 5.366666666666666, 6.066666666666666, 7.266666666666667, 8.333333333333334, 5.3, 6.433333333333334, 7.933333333333334, 6.8, 5.133333333333334, 7.266666666666667, 4.233333333333333],TQ=[[0.2, 1.306], [0.2, 2.22], [0.2, 1.23, 2.729], [0.2, 4.597], [0.2, 3.672, 5.435], [0.2, 2.233], [0.2, 2.908], [0.2, 3.509], [0.2, 3.744], [0.2, 2.473], [0.2, 3.927], [0.2]];const S=([
 (t,q)=>{raios('#1f4a5c','#e08a3c',t,'rgba(255,225,150,.14)');hill(1510,20,.006,'#1b2b3a');at(540,1570+(1-back((t+.35)/.6))*500,1.1,()=>bear({arms:'salute',cap:1},t));txt([['O URSO QUE VIROU',108],['SOLDADO',170,'#ffe08a'],['DE VERDADE',130,'#ffe08a']],t+.5,{y:320})},
 (t,q)=>{sky('#0f5a6b','#7cc0b4');navio(t);proibido(t-q[1]-.9,1100);if(t<q[1]-.05)txt([['OS POLONESES VÃO',108],['PARA A ITÁLIA',130,'#ffe08a']],t);else txt([['MAS ANIMAIS SÃO',110],['PROIBIDOS',160,'#ffe08a']],t-q[1]+.1)},
 (t,q)=>{sky('#0f5a6b','#7cc0b4');navio(t);let d=t-q[1],k=back(d/.6);if(d>0)at(560,1190,k,()=>{x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=40;x.shadowOffsetY=16;rr(-370,-220,740,440,22,PAPER);x.shadowColor='transparent';rr(-370,-220,740,76,[22,22,0,0],'#a8321f');x.font='46px Anton';x.fillStyle=PAPER;x.fillText('EXÉRCITO POLONÊS',-338,-164);
@@ -119,10 +123,12 @@ const TD=[4.033333333333333, 5.366666666666666, 6.066666666666666, 7.26666666666
 (t,q)=>{sky('#27304f','#d78f6a');stars(t,30);hill(1430,18,.006,'#2b3a35',1);x.save();x.filter='sepia(.7) saturate(.6) brightness(.8)';at(540,1420,.95,()=>bear({arms:'salute',cap:1,nosh:1},.5));x.restore();rr(300,1420,480,190,10,'#6d7078');rr(270,1590,540,40,8,'#565962');rr(270,1400,540,34,8,'#83868f');x.font='62px Anton';x.fillStyle=PAPER;x.textAlign='center';x.fillText('WOJTEK',540,1512);x.font='700 40px "Fira Sans"';x.fillText('1942 – 1963',540,1568);x.textAlign='left';
  for(let i=0;i<9;i++){let a=170+i*92+(i>3?10:0);if(a>250&&a<830)continue;limb([a,1640,a+6,1600,a,1560],8,'#3f6b45');el(a,1550,20,20,i%2?'#c22f24':'#fff')}
  if(t<q[1]-.05)txt([['MORREU EM 1963,',116],['AOS 21 ANOS',130,'#ffe08a']],t);else txt([['TEM ESTÁTUAS NA',96],['POLÔNIA, NA ESCÓCIA',96,'#ffe08a'],['E NA ITÁLIA',120,'#ffe08a']],t-q[1]+.1)},
-(t,q)=>{raios('#a8321f','#ee7b35',t,'rgba(255,205,110,.14)');hill(1510,20,.006,'#5d1d1d');at(540,1600,1.25,()=>bear({sit:1,cap:1,tilt:Math.sin(t*1.8)*.08},t));txt([['VOCÊ JÁ CONHECIA',110],['ESSA HISTÓRIA?',134,'#ffe08a'],['Conta nos comentários',50,PAPER,'s']],t+.15,{y:390})}].map((f,i)=>[TD[i],t=>{SAD=0;f(t,TQ[i])}]);
-if(S.length!=TD.length)throw 'cenas';
+(t,q)=>{raios('#a8321f','#ee7b35',t,'rgba(255,205,110,.14)');hill(1510,20,.006,'#5d1d1d');at(540,1600,1.25,()=>bear({sit:1,cap:1,tilt:Math.sin(t*1.8)*.08},t));txt([['VOCÊ JÁ CONHECIA',110],['ESSA HISTÓRIA?',134,'#ffe08a'],['Conta nos comentários',50,PAPER,'s']],t+.15,{y:390})}]).map((f,i)=>[TD[i],t=>{SAD=0;f(t,TQ[i])}]);
+if(S.length!=TD.length)throw 'numero de cenas diferente do roteiro';
+function etiqueta(){if(!ROTULO)return;rr(68,146,262,62,12,'rgba(20,16,30,.72)');x.font='40px Anton';x.fillStyle=PAPER;x.textBaseline='alphabetic';x.fillText(ROTULO,92,192)}
 const ST=[0];S.forEach(s=>ST.push(ST.at(-1)+s[0]));window.DUR=ST.at(-1);window.ST=ST;
 window.draw=t=>{let i=0;while(i<S.length-1&&t>=ST[i+1])i++;let u=t-ST[i];x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;
- if(i&&u<.35){S[i-1][1](S[i-1][0]+u);let r=ez(u/.35)*1250;x.save();x.beginPath();x.arc(540,1150,r,0,T);x.clip();S[i][1](u);x.restore()}else S[i][1](u);x.globalAlpha=1;rr(68,146,262,62,12,'rgba(20,16,30,.72)');x.font='40px Anton';x.fillStyle=PAPER;x.textBaseline='alphabetic';x.fillText('PARTE 2 DE 2',92,192)};
+ if(i&&u<.35){S[i-1][1](S[i-1][0]+u);let r=ez(u/.35)*1250;x.save();x.beginPath();x.arc(540,1150,r,0,T);x.clip();S[i][1](u);x.restore()}else S[i][1](u);x.globalAlpha=1;etiqueta()};
 window.shot=t=>{draw(t);return c.toDataURL('image/jpeg',.93)};
+
 </script>

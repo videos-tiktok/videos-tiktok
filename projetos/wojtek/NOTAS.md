@@ -3,18 +3,7 @@
 Status: versão final em duas partes, `videos/wojtek-parte-1.mp4` e `videos/wojtek-parte-2.mp4`, aprovada em 27/12/2026. O vídeo sem narração e o roteiro abaixo são a primeira versão.
 
 ## Versão em duas partes
-- Voz: Kokoro (kokoro-onnx, voz `pm_alex`, velocidade 1.06, `pt-br`). Modelo em github.com/thewh1teagle/kokoro-onnx, release `model-files-v1.0`.
-- `roteiro.json`: falas por cena. `voz.py` gera a voz e os tempos (`t.json`). `musica.py` usa a música de `build.py`. `mix.sh` junta voz e música.
-- `parte-1` e `parte-2`: cenas (`page.html`), `render.js` e áudio final.
-- Os scripts usam os caminhos da pasta de trabalho original e precisam de ajuste.
-- Histórias longas são divididas em parte 1 e parte 2.
-
-## Montagem
-- `page.html`: cenas em canvas, 1080x1920. A duração de cada cena é o primeiro número de cada item de `S`.
-- `render.js`: `node render.js s` gera uma imagem por cena; `node render.js` gera `v.mp4` sem som (30 fps). Usa playwright e ffmpeg.
-- `musica.m4a`: música original, 36,8 s. Abaixar o volume sob a voz.
-- Fontes: Anton e Fira Sans.
-- Início das cenas (s): 0 / 3,6 / 8,4 / 13 / 18,2 / 23,2 / 27,8 / 33,2. Fim: 36,8. Ajustar à fala.
+- Postada em 27/12/2026. Feita com o kit: `roteiro.json`, `cenas-1.js` e `cenas-2.js`. Ver `GUIA.md`.
 
 ## Roteiro da narração (um trecho por cena)
 1. Este soldado era um urso. E a história é real.
