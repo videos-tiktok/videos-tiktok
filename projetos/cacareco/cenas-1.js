@@ -1,6 +1,6 @@
 [
-(t,q)=>{raios('#1f6f68','#59b39a',t,'rgba(255,235,170,.16)');hill(1510,20,.006,'#174a48');confete(t+1);at(540,1580+(1-back((t+.35)/.6))*500,1.15,()=>rino({wave:1,flor:1},t));
- txt([['ELA RECEBEU CERCA DE',88],['100 MIL VOTOS',156,'#ffe08a']],t+.5,{y:300});txt([['HISTÓRIA REAL',72,INK,'b']],t-q[1]+.1,{y:590})},
+(t,q)=>{raios('#1f6f68','#59b39a',t,'rgba(255,235,170,.16)');hill(1510,20,.006,'#174a48');chuva(t);at(540,1580+(1-back((t+.35)/.6))*500,1.15,()=>rino({wave:1,flor:1},t));
+ txt([['ELA TEVE CERCA DE',104],['100 MIL VOTOS',156,'#ffe08a']],t+.6,{y:300});txt([['ELEIÇÃO DE VERDADE',84,INK,'b']],t-q[1]+.1,{y:610})},
 (t,q)=>{sky('#8fcbd0','#fbeec2');el(820,860,110,110,'#fff6d8');x.beginPath();x.moveTo(-20,1420);x.quadraticCurveTo(200,1380,260,1060);x.quadraticCurveTo(330,960,400,1080);x.quadraticCurveTo(470,1330,640,1360);x.lineTo(1100,1300);x.lineTo(1100,1500);x.lineTo(-20,1500);x.fillStyle='#6fa58c';x.fill();hill(1420,16,.007,'#8db36a',2);arvore(150,1470,.9);arvore(940,1470,1);at(560,1590,t<q[1]?1.05:.8+Math.sin(t*2)*.01,()=>rino({flor:1,tilt:Math.sin(t*2)*.07},t));
  if(t<q[1]-.05)txt([['O NOME DELA ERA',100,INK],['CACARECO',190,VINHO]],t);else txt([['RIO, 1954',84,INK,'b'],['NASCEU NO ZOOLÓGICO',100,INK]],t-q[1]+.1)},
 (t,q)=>{sky('#f2b26b','#fde6b4');cidade('#c98a5e','#d99f6e',1430);hill(1430,12,.006,'#8a9a55',2);portao('ZOO SÃO PAULO');for(let i=0;i<9;i++)poly([[110+i*98,1062],[196+i*98,1062],[153+i*98,1112]],[AMB,'#ee6f57','#5fb0a0'][i%3]);
@@ -37,5 +37,5 @@
 (t,q)=>{SAD=1;sky('#3a4a78','#eda574');cidade('#46517a','#556088',1440);x.fillStyle='#57505c';x.fillRect(0,1440,W,500);for(let i=0;i<6;i++)rr(((i*240-t*240)%1440+1440)%1440-200,1650,130,14,4,'#e9d9b0');at(500+t*22,1610,1,()=>carreta(t,()=>at(-170,-180,.62,()=>rino({flor:1},t))));
  txt([['DIAS ANTES DA ELEIÇÃO,',88],['MANDADA EMBORA',120,'#ffe08a'],['DE SÃO PAULO',120]],t)},
 (t,q)=>{sky('#232a55','#d9805a');stars(t,30);el(800,1010,100,100,'#ffe3a8');hill(1430,20,.006,'#3b3557',1);hill(1540,12,.008,'#292542',3);at(330,1600,.95,()=>urna());SAD=t<q[1]?1:0;at(740,1610,.9,()=>rino({flor:1,tilt:Math.sin(t*1.5)*.08},t));
- txt([['A BRINCADEIRA',120],['ACABOU ALI?',140,'#ffe08a']],t);txt([['CONTINUA NA PARTE 2',84,INK,'b']],t-q[1]+.1,{y:640})}
+ txt([['A BRINCADEIRA',120],['ACABOU?',140,'#ffe08a']],t);txt([['RESPOSTA NA PARTE 2',84,INK,'b']],t-q[1]+.1,{y:640})}
 ]

@@ -10,13 +10,13 @@ r=so.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'dec
 for p in sys.argv[2:] or R:
     S=R[p];o=f'{P}/parte-{p}';os.makedirs(o,exist_ok=True);voz=[];D=[];Q=[]
     for i,s in enumerate(S):
-        cur=.2;q=[];L=[np.zeros(9600,'float32')]
+        cur=.04 if i==0 else .1;q=[];L=[np.zeros(int(cur*48000),'float32')]
         for t in s:
-            a,sr=k.create(t,voice='pm_alex',speed=1.06,lang='pt-br')
+            a,sr=k.create(t,voice='pm_alex',speed=1.13,lang='pt-br')
             z=np.where(np.abs(a)>.01)[0];a=a[max(0,z[0]-700):z[-1]+1900]
             a=resample_poly(a,2,1).astype('float32');a*=.13/np.sqrt((a[np.abs(a)>.02]**2).mean())
-            q.append(round(cur,3));gap=np.zeros(int((.16 if t[-1] in '.!?' else .05)*48000),'float32');L+=[a,gap];cur+=(len(a)+len(gap))/48000
-        d=float(np.ceil(max(cur+(1.9 if i==len(S)-1 else .2),3)*30)/30)
+            q.append(round(cur,3));gap=np.zeros(int((.1 if t[-1] in '.!?' else .05)*48000),'float32');L+=[a,gap];cur+=(len(a)+len(gap))/48000
+        d=float(np.ceil(max(cur+(.8 if i==len(S)-1 else .06),2)*30)/30)
         x=np.concatenate(L);y=np.zeros(int(round(d*48000)),'float32');y[:min(len(x),len(y))]=x[:len(y)];voz.append(y);D.append(d);Q.append(q)
         st=r.create_stream();st.accept_waveform(48000,y);r.decode_stream(st);print(f'parte {p} cena {i} {d:.1f}s | {" ".join(s)} | OUVIDO: {st.result.text}',flush=True)
     sf.write(o+'/voz.wav',np.concatenate(voz),48000);json.dump({'D':D,'Q':Q},open(o+'/t.json','w'));print(f'parte {p} TOTAL {sum(D):.1f}s',flush=True)

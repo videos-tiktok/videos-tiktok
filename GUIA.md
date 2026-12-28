@@ -7,9 +7,21 @@
 - Cada vídeo tem de 60 a 75 segundos. História longa vira parte 1, 2 e, se precisar, 3 ou mais, com etiqueta na tela e "PARTE N |" no começo da legenda. Cada parte termina com gancho para a próxima.
 - **Só postar depois que o usuário assistir e der o ok, naquela conversa.** Postar com o selo de IA.
 
+## Prender a atenção (pedido do usuário em 28/12/2026)
+- **Primeira frase:** o fato mais surpreendente da história, em até 3 segundos, sem data, nome difícil nem apresentação. Só o que é verdade: nada de exagero para chamar clique.
+- **Primeiro quadro:** é a capa. Personagem de olho aberto, texto grande já na tela (use `t+.6` no `txt`) e algo se mexendo que mostre o assunto (ex.: `chuva` de cédulas em `projetos/cacareco/extra.js`).
+- **Toda parte começa com gancho próprio**, inclusive a 2 e a 3. Nunca abrir com "Parte dois": a etiqueta na tela já diz.
+- **Contexto depois:** data, lugar e nomes só a partir da segunda cena, um por vez.
+- **Uma pergunta em aberto** até perto do fim, e uma virada ("só que", "mas") a cada 2 ou 3 cenas. Corte toda frase que não faz a história andar.
+- **Cena curta:** de 3 a 6 segundos, com desenho ou ação diferente em cada frase.
+- **Final:** parte que continua termina na dúvida e diz que a resposta está na próxima. A última termina com pergunta fácil de responder nos comentários ("Você votaria nela?"), sem despedida.
+- Mire em 62 a 68 segundos por parte.
+- O kit já faz sozinho: câmera que aproxima e salta a cada frase, três transições rápidas, texto com salto, efeitos sonoros e voz um pouco mais rápida, com menos pausa. Por causa da câmera, deixe uns 60 px de folga nas laterais dos desenhos.
+- Confira na transcrição se a voz não engoliu a primeira frase.
+
 ## Passo a passo
 1. `bash kit/setup.sh` (baixa a voz do GitHub, uns 700 MB). Rodar os outros comandos na raiz do repositório.
-2. Criar `projetos/NOME/roteiro.json`: `{"1": [["frase 1","frase 2"], ...], "2": [...]}`. Cada item é uma cena com 1 a 3 frases curtas; 10 a 13 cenas por parte, uns 950 caracteres. Escrever nomes estrangeiros como se fala em português (Vóitek). A última cena de uma parte que continua diz "Continua na parte dois."
+2. Criar `projetos/NOME/roteiro.json`: `{"1": [["frase 1","frase 2"], ...], "2": [...]}`. Cada item é uma cena com 1 a 3 frases curtas; 10 a 13 cenas por parte, uns 950 a 1000 caracteres. Escrever nomes estrangeiros como se fala em português (Vóitek). A última cena de uma parte que continua diz "A resposta está na parte dois."
 3. `python3 kit/voz.py projetos/NOME` mostra a duração e o que o reconhecimento de fala entendeu. Se uma frase sair trocada, reescrever a frase, não insistir.
 4. Criar `projetos/NOME/cenas-1.js`, `cenas-2.js`...: uma lista `[(t,q)=>{...}, ...]`, uma função por cena. `t` é o tempo na cena e `q[i]` é quando a frase i começa. Modelo completo: `projetos/wojtek/cenas-1.js`. Desenhos novos (personagens, cenários) vão em `projetos/NOME/extra.js`.
 5. `python3 kit/monta.py projetos/NOME 1 TOTAL_DE_PARTES`

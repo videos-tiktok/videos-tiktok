@@ -1,6 +1,6 @@
 [
-(t,q)=>{raios('#8a2417','#e58f3a',t,'rgba(255,225,130,.16)');hill(1510,20,.006,'#5d1d1d');for(let s of[-1,1])at(540+s*370,1590,.82,()=>{SAD=1;cid({pants:'#2a2d3a',shirt:s<0?'#3a3f55':'#4a5a50',hair:s<0?'#241a18':'#b9b3a8',sk:s<0?SKIN:'#8a5638',tie:'#5fb0a0',p:s},t);SAD=0});at(540,1600,1.12,()=>rino({flor:1,wave:1},t));
- txt([['A RINOCERONTE QUE',104],['GANHOU DOS',120],['POLÍTICOS',160,'#ffe08a']],t+.4)},
+(t,q)=>{raios('#8a2417','#e58f3a',t,'rgba(255,225,130,.16)');hill(1510,20,.006,'#5d1d1d');chuva(t);for(let s of[-1,1])at(540+s*370,1590,.82,()=>{SAD=1;cid({pants:'#2a2d3a',shirt:s<0?'#3a3f55':'#4a5a50',hair:s<0?'#241a18':'#b9b3a8',sk:s<0?SKIN:'#8a5638',tie:'#5fb0a0',p:s},t);SAD=0});at(540,1600,1.12,()=>rino({flor:1,wave:1},t));
+ t<q[1]-.05?txt([['TERIA VENCIDO',130],['TODOS OS',120],['PARTIDOS',170,'#ffe08a']],t+.6):txt([['E NEM ESTAVA',130],['NA CIDADE!',170,'#ffe08a']],t-q[1]+.1)},
 (t,q)=>{sky('#7fb7c9','#fbe6b8');el(840,900,100,100,'#fff6d8');hill(1310,60,.006,'#6fa58c',t*.12);hill(1430,20,.007,'#8db36a',2+t*.4);x.fillStyle='#57505c';x.fillRect(0,1480,W,440);for(let i=0;i<6;i++)rr(((i*240-t*300)%1440+1440)%1440-200,1680,130,14,4,'#e9d9b0');at(150,1480,1,()=>{rr(-8,-430,16,434,4,'#5b6670');rr(-110,-500,220,100,12,VERD);x.font='60px Anton';x.fillStyle=PAPER;x.fillText('RIO →',-76,-428)});at(560,1620,1,()=>carreta(t,()=>at(-170,-180,.62,()=>rino({flor:1},t))));
  txt([['OUTUBRO DE 1959',84,INK,'b']],t);if(t>q[1]-.1)txt([['CACARECO VOLTA',116,INK],['PARA O RIO',150,VINHO]],t-q[1]+.1,{y:440})},
 (t,q)=>{let L=t>q[1]-.05;SAD=!L;sky('#e9a56a','#fde3b3');cidade('#c08a66','#cf9b75',1400);x.fillStyle='#8a7a6b';x.fillRect(0,L?1400:1270,W,660);
@@ -21,7 +21,7 @@
  if(!L)txt([['ESSE NÚMERO É',112,INK],['UMA ESTIMATIVA',132,VINHO]],t);else txt([['MAS TERIA PASSADO',108,INK],['TODOS OS PARTIDOS',112,VINHO]],t-q[1]+.1)},
 (t,q)=>{let L=t>q[1]-.05;SAD=L;sky('#4a3a5f','#c98a7a');x.fillStyle='#5b3520';x.fillRect(0,1500,W,420);for(let i=0;i<5;i++)rr(60+i*210,900,120,600,0,'rgba(255,243,220,.12)');at(540,1500,.98,()=>rino({flor:1,shut:L},t));rr(250,1330,580,330,20,'#8b5a31');rr(220,1300,640,50,12,'#a8703f');x.font='72px Anton';x.fillStyle=AMB;x.textAlign='center';x.fillText('VEREADORA?',540,1480);x.textAlign='left';
  if(L){let k=back((t-q[1]-.1)/.35);if(t>q[1]+.1)at(540,1470,2.2-1.2*Math.min(1,k),()=>{rr(-330,-100,660,200,20,'#c22f24');rr(-312,-82,624,164,14,PAPER);x.font='130px Anton';x.fillStyle='#c22f24';x.textAlign='center';x.fillText('ANULADO',0,48);x.textAlign='left'},-.12)}
- if(!L)txt([['ELA VIROU',120],['VEREADORA?',160,'#ffe08a']],t);else txt([['NÃO! OS VOTOS',116],['FORAM ANULADOS',130,'#ffe08a']],t-q[1]+.1)},
+ if(!L)txt([['ELA VIROU',120],['VEREADORA?',160,'#ffe08a']],t);else txt([['QUE NADA! VOTOS',116],['ANULADOS',160,'#ffe08a']],t-q[1]+.1)},
 (t,q)=>{sky('#1f3f5f','#5fa0a8');stars(t,40);el(540,1290,330,330,'#3f8fa8');x.save();x.beginPath();x.arc(540,1290,330,0,T);x.clip();let s=(t*60)%900;for(let k=-1;k<2;k++){let o=k*900+s;el(300+o,1180,130,90,'#8db36a',.4);el(370+o,1400,90,150,'#8db36a',-.2);el(700+o,1160,170,90,'#7da05c');el(720+o,1370,100,120,'#7da05c',.2)}x.restore();
  at(540,1290,t>q[1]?1.02*back((t-q[1]+.1)/.5):.001,()=>jornal('JORNAL','RINO NAS URNAS'),-.05);if(t<q[1])for(let i=0;i<3;i++){let a=t*1.4+i*2.09;at(540+Math.cos(a)*400,1290+Math.sin(a)*330,.2,()=>jornal('JORNAL','RINO NAS URNAS'),.1)}
  if(t<q[1]-.05)txt([['A NOTÍCIA',120],['CORREU O MUNDO',130,'#ffe08a']],t);else txt([['NEW YORK TIMES',120],['E REVISTA TIME',120,'#ffe08a']],t-q[1]+.1)},
@@ -34,5 +34,5 @@
  else{sky('#d9c7a6','#f3e6c8');for(let i=0;i<4;i++)rr(60+i*270,840,30,700,0,'rgba(140,100,60,.18)');x.fillStyle='#8b5a31';x.fillRect(0,1540,W,400);rr(330,1420,420,200,12,'#6b3f22');rr(370,1470,340,96,8,PAPER);x.font='58px Anton';x.fillStyle=INK;x.textAlign='center';x.fillText('CACARECO',540,1540);x.textAlign='left';at(540,1190,1,()=>{rr(-240,-230,480,450,12,'#b8862f');rr(-206,-196,412,382,6,CEU);at(0,40,.95,()=>rhead({flor:1},1))});at(130,1640,.95,()=>cid(gt(0,{hat:0}),t));at(930,1640,.95,()=>cid(gt(1),t))}
  if(!L)txt([['1954 – 1962',84,INK,'b'],['ELA VIVEU 8 ANOS',122]],t);else txt([['O ESQUELETO DELA ESTÁ',96,INK],['EM UM MUSEU DA USP',102,VINHO]],t-q[1]+.1)},
 (t,q)=>{raios('#1f6f68','#59b39a',t,'rgba(255,235,170,.16)');hill(1510,20,.006,'#174a48');confete(t);at(540,1590,1.18,()=>rino({wave:1,flor:1},t));
- txt([['VOCÊ JÁ CONHECIA',112],['A CACARECO?',160,'#ffe08a']],t);txt([['CONTA NOS COMENTÁRIOS',64,INK,'b']],t-1.1,{y:630})}
+ txt([['VOCÊ VOTARIA',130],['NA CACARECO?',150,'#ffe08a']],t);txt([['SIM OU NÃO? COMENTA!',64,INK,'b']],t-1.1,{y:630})}
 ]

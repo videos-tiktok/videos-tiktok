@@ -1,6 +1,6 @@
 // Funções de desenho (canvas 1080x1920). Ver GUIA.md
 
-let SAD=0;const x=document.getElementById('c').getContext('2d',{willReadFrequently:true}),W=1080,H=1920,T=Math.PI*2;
+let SAD=0,CX=0;const x=document.getElementById('c').getContext('2d',{willReadFrequently:true}),W=1080,H=1920,T=Math.PI*2;
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ez=v=>1-Math.pow(1-cl(v),3),back=v=>{v=cl(v);return 1+2.2*Math.pow(v-1,3)+1.2*Math.pow(v-1,2)};
 const rnd=i=>{let s=Math.sin(i*127.1+3.7)*43758.5453;return s-Math.floor(s)};
 const INK='#1d1a2b',FUR='#7a4526',FURD='#5b301b',MUZ='#d9a066',AMB='#f6b13d',PAPER='#fff3dc',OLV='#66703f',OLVD='#4a5230',SKIN='#e0a47c';
@@ -17,7 +17,7 @@ function head(o,t){ // origin head centre
  el(0,0,142,128,FUR);
  el(0,46,76,60,MUZ);el(0,18,32,22,INK);el(-9,11,9,5,'#6b6680');
  x.lineWidth=7;x.strokeStyle=INK;x.lineCap='round';x.beginPath();x.moveTo(0,38);x.lineTo(0,56);x.moveTo(-28,60);x.quadraticCurveTo(-12,78,0,57);x.quadraticCurveTo(12,78,28,60);x.stroke();
- let bl=(t%2.7)<.12?.12:1;
+ let bl=((t+1)%2.7)<.12?.12:1;
  if(o.shut){for(let s of[-1,1]){x.beginPath();x.arc(58*s,-16,14,.2,Math.PI-.2);x.stroke()}}
  else for(let s of[-1,1]){el(58*s,-18,13,15*bl,INK);if(bl==1)el(58*s+4,-23,4.5,4.5,'#fff')}
  if(o.cap){x.beginPath();x.moveTo(-112,-78);x.quadraticCurveTo(-120,-176,0,-182);x.quadraticCurveTo(120,-176,112,-78);x.quadraticCurveTo(0,-116,-112,-78);x.fillStyle=OLV;x.fill();
@@ -49,7 +49,7 @@ function man(o,t){ // ~640 tall
  else{poly([[-74,-582+br],[-52,-644+br],[66,-650+br],[76,-588+br]],OLVD)}
 }
 function txt(lines,t,o={}){ // staggered lines, top zone
- let y=(o.y||300)+65;lines.forEach((l,i)=>{let[s,z,col,box]=l;if(box=='s')y+=26;let k=ez((t-.12-i*.22)/.4);y+=z*(i?1.17:0);x.save();x.globalAlpha=k;x.translate(90,y+(1-k)*50);
+ let y=(o.y||300)+65;lines.forEach((l,i)=>{let[s,z,col,box]=l;if(box=='s')y+=26;let u=(t-.03-i*.13)/.24,k=ez(u);y+=z*(i?1.17:0);x.save();x.setTransform(1,0,0,1,CX,0);x.globalAlpha=k;x.translate(90,y+(1-k)*40);{let e=.8+.2*back(u);x.scale(e,e)}
   x.font=(box=='s'?'700 ':'')+z+'px '+(box=='s'?'"Fira Sans"':'Anton');x.textBaseline='alphabetic';
   let w=x.measureText(s).width;if(w>860)throw 'largo: '+s+' '+w;
   if(box=='b'){rr(-22,-z*.98,w+44,z*1.2,10,AMB)}
