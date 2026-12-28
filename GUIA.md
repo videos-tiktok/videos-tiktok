@@ -23,3 +23,12 @@
 - `at(x,y,escala,()=>desenho,giro)`, `el` elipse, `rr` retângulo redondo, `poly`, `limb` braço ou traço, `sky`, `hill`, `raios`, `stars`, `noite`, `navio`, `montes`, `truck`, `fogueira`, `proibido`.
 - `bear(o,t)`, `man(o,t)` soldado, `pes({pants,shirt,hair,skirt,long},t)` pessoa comum. `SAD=1` no começo da cena deixa as pessoas sérias.
 - Cada história precisa de personagem próprio em `extra.js`, no mesmo estilo de formas simples. Não transformar o urso em outro bicho só trocando a cor.
+
+## Hashtags da legenda
+O usuário pediu (27/12/2026) hashtags virais em todos os vídeos, para alcançar mais gente. Use exatamente 5, no fim da legenda:
+- 2 de alcance: #fyp #viral (troque uma delas por uma tendência atual do Brasil só se tiver relação real com a história)
+- 2 do canal: #historiareal #curiosidades
+- 1 do assunto do vídeo
+
+Assunto na primeira semana: Cacareco #cacareco, Togo #cachorro, Estrasburgo #misterio, emus #australia, Endurance #sobrevivencia, Paricutín #vulcao, Hachikō #hachiko.
+Acompanhe os números: se as de alcance não ajudarem, sugira a troca ao usuário.
