@@ -1,6 +1,6 @@
 # Cacareco, a rinoceronte dos 100 mil votos
 
-Status: feita em 28/12/2026, esperando ok. Vídeos: `videos/cacareco-parte-1.mp4` e `videos/cacareco-parte-2.mp4`. Marcar como IA ao postar.
+Status: aprovada e postada em 28/12/2026. Vídeos: `videos/cacareco-parte-1.mp4` e `videos/cacareco-parte-2.mp4`. Marcar como IA ao postar.
 
 ## Legendas
 1. PARTE 1 | Uma rinoceronte recebeu cerca de 100 mil votos em São Paulo 🦏🗳️ E é história real! Cacareco nasceu no Rio, foi emprestada para São Paulo e conquistou a cidade. #fyp #viral #historiareal #curiosidades #cacareco
