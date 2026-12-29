@@ -1,6 +1,6 @@
 # Togo, o cão que fez o trecho mais longo
 
-Status: feita em 29/12/2026, esperando ok. Vídeos: `videos/togo-parte-1.mp4`, `videos/togo-parte-2.mp4`, `videos/togo-parte-3.mp4`. Marcar como IA ao postar.
+Status: aprovada e postada em 29/12/2026. Vídeos: `videos/togo-parte-1.mp4`, `videos/togo-parte-2.mp4`, `videos/togo-parte-3.mp4`. Marcar como IA ao postar.
 
 ## Legendas
 1. PARTE 1 | Ninguém queria este filhote. Anos depois, uma cidade inteira precisou dele 🐕❄️ História real do Togo, no Alasca. #fyp #viral #historiareal #curiosidades #cachorro
