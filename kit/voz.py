@@ -20,3 +20,5 @@ for p in sys.argv[2:] or R:
         x=np.concatenate(L);y=np.zeros(int(round(d*48000)),'float32');y[:min(len(x),len(y))]=x[:len(y)];voz.append(y);D.append(d);Q.append(q)
         st=r.create_stream();st.accept_waveform(48000,y);r.decode_stream(st);print(f'parte {p} cena {i} {d:.1f}s | {" ".join(s)} | OUVIDO: {st.result.text}',flush=True)
     sf.write(o+'/voz.wav',np.concatenate(voz),48000);json.dump({'D':D,'Q':Q},open(o+'/t.json','w'));print(f'parte {p} TOTAL {sum(D):.1f}s',flush=True)
+    f1=Q[0][1] if len(Q[0])>1 else D[0]
+    print(f'parte {p} ABERTURA primeira frase {f1:.1f}s | '+('ok' if f1<=2.2 else 'LONGA DEMAIS: encurte para no máximo 2,2 s (umas 6 palavras)'),flush=True)
