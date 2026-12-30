@@ -1,6 +1,6 @@
 # A praga da dança de Estrasburgo, 1518
 
-Status: feita, esperando ok. Vídeos: `videos/danca-parte-1.mp4`, `videos/danca-parte-2.mp4`. Marcar como IA ao postar.
+Status: aprovada e postada em 30/12/2026. Vídeos: `videos/danca-parte-1.mp4`, `videos/danca-parte-2.mp4`. Marcar como IA ao postar.
 
 ## Legendas
 1. PARTE 1 | Em 1518, uma mulher começou a dançar na rua, sem música. Dias depois, eram dezenas 💃😨 #fyp #viral #historiareal #curiosidades #misterio
