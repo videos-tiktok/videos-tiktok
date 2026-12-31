@@ -1,6 +1,6 @@
 # A guerra dos emus, Austrália, 1932
 
-Status: feita em 31/12/2026, esperando ok. Vídeos: `videos/emus-parte-1.mp4`, `videos/emus-parte-2.mp4`. Marcar como IA ao postar.
+Status: aprovada e postada em 31/12/2026. Vídeos: `videos/emus-parte-1.mp4`, `videos/emus-parte-2.mp4`. Marcar como IA ao postar.
 
 ## Legendas
 1. PARTE 1 | Em 1932, a Austrália mandou soldados com metralhadora contra... aves 😳 E a arma travou! #fyp #viral #historiareal #curiosidades #australia
