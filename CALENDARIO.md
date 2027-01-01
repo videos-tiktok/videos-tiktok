@@ -7,7 +7,7 @@
 | ter 29/12/2026 | Togo, o cão que fez o trecho mais longo da corrida do soro no Alasca, 1925, enquanto Balto ficou com a fama | 3 | postada |
 | qua 30/12/2026 | A praga da dança de Estrasburgo, 1518 (número de vítimas e mortes é discutido) | 2 | postada |
 | qui 31/12/2026 | A guerra dos emus, Austrália, 1932 (tom leve, sem mostrar morte de animais) | 2 | postada |
-| sex 01/01/2027 | Endurance: 28 homens presos no gelo da Antártida, e todos voltaram vivos, 1914 a 1916 | 3 | a fazer |
+| sex 01/01/2027 | Endurance: 28 homens presos no gelo da Antártida, e todos voltaram vivos, 1914 a 1916 | 3 | feita, esperando ok |
 | sáb 02/01/2027 | Paricutín, o vulcão que nasceu no milharal de um agricultor, México, 1943 | 2 | a fazer |
 | dom 03/01/2027 | Hachikō, o cão que esperou o dono por quase dez anos, Tóquio, 1925 a 1935 | 2 | a fazer |
 
